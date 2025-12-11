@@ -58,6 +58,7 @@ The most **up to date** list of SuperTokens docs, talks, tools, examples & artic
 
 <!-- - [SuperTokens DevTools](link) -->
 - [NestJS + GraphQL + Supertokens](https://github.com/BE-CH/nestjs-graphql-supertokens) - NestJS with GraphQL routes together with Supertokens.
+- [Supertokens RBAC Schema Mirations CLI & SDK (Go)](https://github.com/BeardedWonderDev/st-migrate-go) - Go-based CLI/SDK that applies SuperTokens role/permission migrations using golang-migrate–style YAML files with automatic up/down to target version
 
 ## Articles
 
